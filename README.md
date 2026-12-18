@@ -10,8 +10,8 @@ This small static site exists so people can understand Wizstar Radar in one plac
 
 ## Local preview
 
-Open `index.html`, or run `python3 -m http.server 8765 --directory site` and visit `http://127.0.0.1:8765/`.
+Open `index.html`, or run `python3 -m http.server 8765 --directory docs` and visit `http://127.0.0.1:8765/`.
 
 ## Publishing
 
-The `site/` directory is served by GitHub Pages from the `main` branch root (`.nojekyll` disables Jekyll processing).
+The `docs/` directory is served by GitHub Pages from the `main` branch (`.nojekyll` disables Jekyll processing).
